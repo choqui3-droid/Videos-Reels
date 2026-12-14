@@ -1,0 +1,6 @@
+*.f32
+video_mudo.mp4
+mezcla.wav
+seg*.mp3
+render.log
+__pycache__/
